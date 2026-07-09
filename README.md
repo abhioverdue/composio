@@ -46,8 +46,3 @@ The pipeline does three passes per app:
 3. A verification pass that checks whether the source text actually supports the claim before it is accepted.
 
 Anything that is not clearly supported is written to data/needs_human_review.json instead of being silently accepted.
-
-## Project rating
-
-Overall: 9/10. The pipeline is useful, reproducible, and honest about where it needs a human. The main weakness is that some public docs are thin or login-walled, so a few rows are still best treated as low-confidence rather than polished facts.
-# composio
