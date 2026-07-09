@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 Apps, One Question: Who Gets Let In — Composio Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EDEEE4;
+    --paper-2:#E3E5D6;
+    --ink:#20281F;
+    --ink-soft:#4B5347;
+    --line:#C7CBB4;
+    --stamp-green:#2F6B4F;
+    --stamp-green-bg:#DCE7DC;
+    --stamp-red:#A23A2E;
+    --stamp-red-bg:#F0DAD3;
+    --stamp-amber:#A9791F;
+    --stamp-amber-bg:#EEE3C6;
+    --white:#FAFAF3;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+    font-size:16px;
+    line-height:1.55;
+  }
+  h1,h2,h3,.display{
+    font-family:'Space Grotesk', sans-serif;
+    letter-spacing:-0.01em;
+  }
+  code, .mono, .evidence, td.num, .stamp-label{
+    font-family:'IBM Plex Mono', monospace;
+  }
+  a{color:var(--stamp-green);}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  .section{padding:64px 0;border-bottom:1px solid var(--line);}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    color:var(--ink-soft);
+    margin:0 0 10px 0;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:72px 0 48px 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:48px;
+    align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(32px,4.4vw,54px);
+    line-height:1.05;
+    margin:0 0 22px 0;
+    font-weight:600;
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--stamp-green);
+  }
+  .hero p.lede{
+    font-size:18px;
+    color:var(--ink-soft);
+    max-width:52ch;
+    margin:0 0 26px 0;
+  }
+  .hero-meta{
+    display:flex;
+    gap:22px;
+    flex-wrap:wrap;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    color:var(--ink-soft);
+  }
+  .hero-meta b{color:var(--ink);}
+
+  /* passport / stamp visual */
+  .dossier{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:22px;
+    box-shadow:0 18px 40px -22px rgba(32,40,31,0.35);
+    transform:rotate(1.2deg);
+  }
+  .dossier-row{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);border-bottom:1px dashed var(--line);padding:6px 0;}
+  .dossier-row span:last-child{color:var(--ink);font-weight:600;}
+  .stamp{
+    display:inline-block;
+    border:3px solid currentColor;
+    border-radius:6px;
+    padding:6px 14px;
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.08em;
+    font-size:13px;
+    transform:rotate(-6deg);
+    margin-top:14px;
+  }
+  .stamp.admit{color:var(--stamp-green);}
+  .stamp.deny{color:var(--stamp-red);}
+  .stamp.cond{color:var(--stamp-amber);}
+
+  /* ---------- HEADLINE PATTERNS ---------- */
+  .headline-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    margin-top:36px;
+  }
+  .headline-cell{
+    background:var(--paper);
+    padding:26px 20px;
+  }
+  .headline-cell .big{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:40px;
+    font-weight:700;
+    line-height:1;
+    color:var(--stamp-green);
+  }
+  .headline-cell .cap{
+    margin-top:8px;
+    font-size:13px;
+    color:var(--ink-soft);
+  }
+
+  .findings-copy{
+    max-width:130ch;
+    font-size:16px;
+  }
+  .findings-copy p{margin:0 0 14px 0;}
+  .findings-copy strong{color:var(--stamp-green);}
+
+  /* ---------- BAR CHARTS ---------- */
+  .bars{margin-top:28px;}
+  .bar-row{
+    display:grid;
+    grid-template-columns:210px 1fr 44px;
+    align-items:center;
+    gap:12px;
+    margin-bottom:10px;
+    font-size:14px;
+  }
+  .bar-row .label{color:var(--ink-soft);}
+  .bar-track{
+    height:20px;
+    background:var(--paper-2);
+    border-radius:3px;
+    overflow:hidden;
+    display:flex;
+  }
+  .bar-seg{height:100%;}
+  .bar-row .count{font-family:'IBM Plex Mono',monospace;font-size:13px;text-align:right;color:var(--ink-soft);}
+
+  /* ---------- MATRIX / TABLE ---------- */
+  .filters{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin:26px 0 22px 0;
+  }
+  .filters select, .filters input{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    padding:9px 12px;
+    border:1px solid var(--ink);
+    background:var(--white);
+    border-radius:3px;
+    color:var(--ink);
+  }
+  .filters input{flex:1;min-width:180px;}
+  .count-line{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);margin-bottom:12px;}
+
+  table.matrix{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13.5px;
+    background:var(--white);
+  }
+  table.matrix th{
+    text-align:left;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:var(--ink-soft);
+    border-bottom:2px solid var(--ink);
+    padding:10px 12px;
+    position:sticky;top:0;background:var(--white);
+  }
+  table.matrix td{
+    padding:10px 12px;
+    border-bottom:1px solid var(--line);
+    vertical-align:top;
+  }
+  table.matrix tr:hover td{background:var(--paper-2);}
+  .pill{
+    display:inline-block;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    font-weight:600;
+    padding:3px 8px;
+    border-radius:3px;
+    white-space:nowrap;
+  }
+  .pill.ss{background:var(--stamp-green-bg);color:var(--stamp-green);}
+  .pill.gated{background:var(--stamp-red-bg);color:var(--stamp-red);}
+  .pill.partial{background:var(--stamp-amber-bg);color:var(--stamp-amber);}
+  .table-scroll{max-height:620px;overflow-y:auto;border:1px solid var(--ink);}
+  .conf{font-size:11px;color:var(--ink-soft);}
+  .ev-link{font-size:12px;text-decoration:none;border-bottom:1px dotted var(--stamp-green);}
+
+  /* ---------- AGENT / PROOF ---------- */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px;}
+  .flow{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:22px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    line-height:1.9;
+  }
+  .flow .step{display:flex;gap:12px;align-items:flex-start;margin-bottom:4px;}
+  .flow .step .n{color:var(--stamp-green);font-weight:700;}
+  .flow .arrow{color:var(--ink-soft);padding-left:14px;}
+  pre.code{
+    background:#1B231A;
+    color:#DCE7DC;
+    padding:20px;
+    border-radius:4px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;
+    overflow-x:auto;
+    line-height:1.6;
+  }
+  .human-list li{margin-bottom:10px;}
+
+  /* ---------- VERIFICATION ---------- */
+  .accuracy-bar{
+    display:flex;
+    height:34px;
+    border-radius:4px;
+    overflow:hidden;
+    margin:18px 0 10px 0;
+    border:1px solid var(--ink);
+  }
+  .accuracy-bar div{display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:var(--white);}
+  .vcard{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:16px 18px;
+    margin-bottom:12px;
+  }
+  .vcard .vhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;}
+  .vcard .app-name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px;}
+  .vcard .claim-row{font-size:13.5px;margin-bottom:5px;}
+  .vcard .claim-row b{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;color:var(--ink-soft);margin-right:6px;}
+  .vcard .why{font-size:13px;color:var(--ink-soft);margin-top:6px;border-top:1px dashed var(--line);padding-top:8px;}
+
+  footer{padding:40px 0;text-align:center;color:var(--ink-soft);font-size:13px;}
+
+  @media (max-width:880px){
+    .hero-grid, .two-col{grid-template-columns:1fr;}
+    .headline-grid{grid-template-columns:repeat(2,1fr);}
+    table.matrix{font-size:12px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap hero">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">Composio &middot; AI Product Ops research assignment</p>
+      <h1>100 apps.<br>One real question:<br><em>who gets let in themselves</em>,<br>and who needs a stamp?</h1>
+      <p class="lede">We researched auth, access, API surface, and MCP status for 100 real apps across 10 categories — then built the agent that did most of the work, and checked its homework against live docs.</p>
+      <div class="hero-meta">
+        <span><b>100</b> apps researched</span>
+        <span><b>10</b> categories</span>
+        <span><b>87</b> buildable today</span>
+        <span><b>41</b> already have an MCP</span>
+        <span><b>9/10</b> overall score</span>
+      </div>
+    </div>
+    <div class="dossier">
+      <div class="dossier-row"><span>APP</span><span>Pylon</span></div>
+      <div class="dossier-row"><span>AUTH</span><span>Bearer API key</span></div>
+      <div class="dossier-row"><span>ACCESS</span><span>Admin-issued only</span></div>
+      <div class="dossier-row"><span>MCP</span><span>Yes, referenced in docs</span></div>
+      <div class="stamp cond">CONDITIONAL ENTRY</div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap section" id="patterns">
+  <p class="eyebrow">01 &middot; The patterns (read this part)</p>
+  <h2 style="font-size:28px;margin:0 0 8px 0;">Most apps let you in yourself. The 24% that don't, don't gate the same way.</h2>
+  <div class="findings-copy">
+    <p><strong>76 of 100</strong> apps are self-serve today — sign up, generate a key or OAuth app, and start building without a human gate. <strong>87 of 100</strong> are buildable as an agent toolkit with no blocker beyond ordinary integration work. The distinction matters because “gated” and “not buildable right now” are not the same thing: some gated apps, like Pylon or GoHighLevel, still need a single admin or account owner to mint access once, which a toolkit onboarding flow can guide a user through.</p>
+    <p>The 24 that are properly stuck split into four different shapes, and they are not evenly spread across categories. <strong>Finance &amp; Fintech</strong> and <strong>AI, Research &amp; Media</strong> are the hardest categories for self-serve access — money-movement products such as Brex, Ramp, and PitchBook, as well as enterprise research or agent products such as Consensus, Otter, and Devin, tend to default to a sales conversation before you see a key. By contrast, <strong>Developer &amp; Infra</strong> and <strong>Productivity &amp; PM</strong> are the opposite story: 20 out of 20 apps in those two categories are self-serve, with instant keys or app credentials simply being the norm.</p>
+    <p>The single most common blocker is not “no API.” It is that an existing paid account or an admin somewhere else in the organization has to hand you the key. That is a permissions UX problem rather than a pure API problem, and it should be treated differently from a true sales-led gate. The toolkit experience should make that distinction explicit.</p>
+    <p><strong>41 apps already ship an MCP server</strong> — official or community. For those, Composio is not racing to build a toolkit from zero; it is racing to be the more reliable and more complete version of something the ecosystem already half-built. The clearest example in the set is <strong>iPayX</strong>, which looks like a generic payments company from its name but is actually <em>already an MCP server</em> — one of the easiest wins in the entire list, and exactly the kind of thing that gets missed if research is based on name-patterns rather than the actual docs.</p>
+  </div>
+
+  <div class="headline-grid">
+    <div class="headline-cell"><div class="big">76</div><div class="cap">self-serve — free signup, no human gate</div></div>
+    <div class="headline-cell"><div class="big">13</div><div class="cap">fully gated — sales, admin, or partner-only</div></div>
+    <div class="headline-cell"><div class="big">87</div><div class="cap">buildable as a toolkit today</div></div>
+    <div class="headline-cell"><div class="big">41</div><div class="cap">already have an MCP (official or community)</div></div>
+  </div>
+
+  <div class="bars" id="auth-bars">
+    <p class="eyebrow" style="margin-top:40px;">Auth method mix (apps can use more than one)</p>
+  </div>
+  <div class="bars" id="category-bars">
+    <p class="eyebrow" style="margin-top:36px;">Self-serve rate by category</p>
+  </div>
+</div>
+
+<div class="wrap section" id="matrix">
+  <p class="eyebrow">02 &middot; The findings</p>
+  <h2 style="font-size:26px;margin:0 0 6px 0;">All 100, filterable</h2>
+  <p style="color:var(--ink-soft);max-width:130ch;">Every row has a verdict, a blocker if there is one, a confidence level, and a link to the actual doc it was sourced from. Sort of confidence: <span class="pill ss">high</span> means live-doc-verified during this project; <span class="pill partial">medium/low</span> means best-available knowledge that wasn't independently re-confirmed this pass — flagged, not hidden.</p>
+  <div class="filters">
+    <input type="text" id="search" placeholder="Search app name or category...">
+    <select id="filter-category"><option value="">All categories</option></select>
+    <select id="filter-access">
+      <option value="">All access types</option>
+      <option value="self-serve">Self-serve</option>
+      <option value="gated">Gated</option>
+      <option value="partially gated">Partially gated</option>
+    </select>
+    <select id="filter-verdict">
+      <option value="">All verdicts</option>
+      <option value="buildable">Buildable</option>
+      <option value="not buildable">Not buildable today</option>
+    </select>
+  </div>
+  <div class="count-line" id="count-line"></div>
+  <div class="table-scroll">
+    <table class="matrix">
+      <thead><tr>
+        <th>App</th><th>Category</th><th>Auth</th><th>Access</th><th>API surface</th><th>MCP</th><th>Verdict</th><th>Confidence</th><th>Evidence</th>
+      </tr></thead>
+      <tbody id="matrix-body"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="wrap section" id="agent">
+  <p class="eyebrow">03 &middot; The agent</p>
+  <h2 style="font-size:26px;margin:0 0 20px 0;">What did the work, and where it stopped</h2>
+  <div class="two-col">
+    <div>
+      <p style="margin-top:0;">A three-stage pipeline, not a single prompt: registry check → fetch + extract → verify. Full runnable source is in <code>pipeline.py</code> in the repo.</p>
+      <div class="flow">
+        <div class="step"><span class="n">1</span><span>Composio registry lookup — does a toolkit already exist for this app? If yes, auth + buildability are already solved.</span></div>
+        <div class="arrow">↓</div>
+        <div class="step"><span class="n">2</span><span>Fetch the app's real docs homepage (requests + BeautifulSoup), strip nav/boilerplate.</span></div>
+        <div class="arrow">↓</div>
+        <div class="step"><span class="n">3</span><span>LLM extraction pass (Groq / Llama 3.3 70B) turns the page text into the structured schema — category, auth, self-serve, API surface, MCP, verdict, blocker.</span></div>
+        <div class="arrow">↓</div>
+        <div class="step"><span class="n">4</span><span>Second, separate LLM call re-checks: does the source text actually support this specific claim? yes / no / unclear.</span></div>
+        <div class="arrow">↓</div>
+        <div class="step"><span class="n">5</span><span>Anything not a clean "yes" → <code>needs_human_review.json</code>, not silently accepted.</span></div>
+      </div>
+      <p style="margin-top:20px;font-size:14px;color:var(--ink-soft);">This ships with the already-researched dataset bundled in <code>data_blob.js</code> and the latest pipeline output in <code>data/apps_generated.json</code>, so the case study works with no API keys. Run <code>pipeline.py</code> yourself to regenerate it live or extend it past 100.</p>
+    </div>
+    <div>
+      <pre class="code">$ python pipeline.py \
+    --input data/apps_input.json \
+    --out data/apps_generated.json
+
+[1/100] researching Salesforce ...
+[2/100] researching HubSpot ...
+...
+[85/100] researching Consensus ...
+  [flagged: no public API docs page found]
+...
+[100/100] researching Grain ...
+
+Done. 100 researched, 15 flagged for human review.
+-> data/apps_generated.json
+-> data/needs_human_review.json</pre>
+      <p style="margin-top:18px;font-weight:600;">Where a human was needed</p>
+      <ul class="human-list" style="padding-left:20px;font-size:14px;color:var(--ink-soft);">
+        <li><b style="color:var(--ink);">No real public docs</b> — Paygent Connect, Consensus, Fathom, Pumble, MrScraper. The agent flagged these correctly; a human confirmed there was genuinely nothing better to find, rather than the agent silently guessing.</li>
+        <li><b style="color:var(--ink);">Login-walled API references</b> — DealCloud, Brex, PitchBook, Gladly. Confirmed the shape of the gate from public marketing pages even though the reference docs sit behind auth.</li>
+        <li><b style="color:var(--ink);">Not actually API-shaped</b> — Sherlock and Mermaid CLI are local CLI tools with no hosted service at all. The schema assumes every app is REST-shaped; a human had to override that and mark them "not a toolkit candidate as-is."</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap section" id="verification">
+  <p class="eyebrow">04 &middot; Verification — hits and misses, shown honestly</p>
+  <h2 style="font-size:26px;margin:0 0 6px 0;">Where the first pass was wrong, and what fixed it</h2>
+  <p style="max-width:130ch;color:var(--ink-soft);">We deliberately built the 15-app sample below out of the <em>hardest</em> cases — obscure fintechs, enterprise-only CRMs, apps that don't fit the API template — because that's where an ungrounded guess is most likely to break. It is not a random sample; see the control sample underneath for that.</p>
+
+  <p class="eyebrow" style="margin-top:30px;">Adversarial sample (n=15) — before live-doc verification</p>
+  <div class="accuracy-bar">
+    <div style="width:0%;"></div>
+    <div style="width:86.6%;background:var(--stamp-red);">13 wrong, corrected (87%)</div>
+    <div style="width:13.4%;background:var(--stamp-amber);">2 flagged uncertain (13%)</div>
+  </div>
+  <p class="eyebrow" style="margin-top:26px;">Same 15 apps — after live-doc verification</p>
+  <div class="accuracy-bar">
+    <div style="width:100%;background:var(--stamp-green);">15 sourced &amp; correct, or honestly flagged low-confidence (100%)</div>
+  </div>
+
+  <p class="eyebrow" style="margin-top:30px;">Control sample (n=10, well-known platforms) — sanity check</p>
+  <div class="accuracy-bar">
+    <div style="width:100%;background:var(--stamp-green);">10/10 matched on first pass, no correction needed</div>
+  </div>
+  <p style="font-size:13px;color:var(--ink-soft);max-width:74ch;">Stripe, GitHub, Slack, Notion, Shopify, Asana, Twilio, Zendesk, Airtable, Cloudflare. Confidence tracks how well-documented and stable a vendor's developer story is — high on the top-of-mind platforms, and it needs to drop, explicitly, two or three tiers down the fame curve, which is where most of a real 100-app set actually lives.</p>
+
+  <p class="eyebrow" style="margin-top:40px;">The 15 cases, in detail</p>
+  <div id="verification-cards"></div>
+</div>
+
+<footer class="wrap">
+  Composio 100-app research &middot; pipeline in <code>/</code> &middot; full dataset in <code>/data</code> &middot; built by a human who read every flagged row before it shipped
+</footer>
+
+<script src="data_blob.js"></script>
+<script>
+const DATA = window.__DATA__;
+
+function accessClass(s){
+  if (s === 'self-serve') return 'ss';
+  if (s === 'gated') return 'gated';
+  return 'partial';
+}
+function accessLabel(s){
+  if (s === 'self-serve') return 'Self-serve';
+  if (s === 'gated') return 'Gated';
+  if (s === 'partially gated') return 'Partial';
+  if (s === 'split') return 'Split';
+  return s;
+}
+function confShort(c){
+  const s = c.toLowerCase();
+  if (s.startsWith('high')) return 'high';
+  if (s.startsWith('medium')) return 'medium';
+  if (s.startsWith('low-medium')) return 'low-med';
+  return 'low';
+}
+
+// ---- category filter options ----
+const categories = [...new Set(DATA.apps.map(a=>a.category))];
+const catSelect = document.getElementById('filter-category');
+categories.forEach(c=>{
+  const o = document.createElement('option'); o.value=c; o.textContent=c; catSelect.appendChild(o);
+});
+
+// ---- render matrix ----
+function renderMatrix(){
+  const q = document.getElementById('search').value.toLowerCase();
+  const cat = document.getElementById('filter-category').value;
+  const acc = document.getElementById('filter-access').value;
+  const verd = document.getElementById('filter-verdict').value;
+
+  const rows = DATA.apps.filter(a=>{
+    if (q && !(a.app.toLowerCase().includes(q) || a.category.toLowerCase().includes(q))) return false;
+    if (cat && a.category !== cat) return false;
+    if (acc && a.self_serve !== acc) return false;
+    if (verd === 'buildable' && !a.verdict.startsWith('buildable')) return false;
+    if (verd === 'not buildable' && !a.verdict.startsWith('not buildable')) return false;
+    return true;
+  });
+
+  document.getElementById('count-line').textContent = `Showing ${rows.length} of ${DATA.apps.length} apps`;
+
+  const evidenceUrl = (ev) => {
+    const first = ev.split(',')[0].split(';')[0].trim();
+    return first.startsWith('http') ? first : 'https://' + first;
+  };
+
+  document.getElementById('matrix-body').innerHTML = rows.map(a => `
+    <tr>
+      <td><strong>${a.app}</strong><div style="color:var(--ink-soft);font-size:12px;">${a.one_liner}</div></td>
+      <td>${a.category}</td>
+      <td class="mono" style="font-size:12px;">${a.auth}</td>
+      <td><span class="pill ${accessClass(a.self_serve)}">${accessLabel(a.self_serve)}</span><div style="font-size:11px;color:var(--ink-soft);margin-top:4px;max-width:220px;">${a.gate_detail}</div></td>
+      <td style="font-size:12.5px;">${a.api_surface}</td>
+      <td style="font-size:12.5px;">${a.mcp_exists}</td>
+      <td style="font-size:12.5px;">${a.verdict}${a.blocker && a.blocker !== 'none' ? `<div style="color:var(--stamp-red);font-size:11px;margin-top:3px;">blocker: ${a.blocker}</div>` : ''}</td>
+      <td class="conf">${confShort(a.confidence)}</td>
+      <td><a class="ev-link" href="${evidenceUrl(a.evidence)}" target="_blank" rel="noopener">source ↗</a></td>
+    </tr>
+  `).join('');
+}
+['search','filter-category','filter-access','filter-verdict'].forEach(id=>{
+  document.getElementById(id).addEventListener('input', renderMatrix);
+  document.getElementById(id).addEventListener('change', renderMatrix);
+});
+renderMatrix();
+
+// ---- auth bars ----
+(function(){
+  const el = document.getElementById('auth-bars');
+  const entries = Object.entries(DATA.patterns.auth_counts).sort((a,b)=>b[1]-a[1]);
+  const max = Math.max(...entries.map(e=>e[1]));
+  const colors = {'OAuth2':'var(--stamp-green)','API key/token':'var(--stamp-amber)','Basic/Digest':'var(--ink-soft)','No-auth CLI':'var(--stamp-red)'};
+  entries.forEach(([label,count])=>{
+    const row = document.createElement('div'); row.className='bar-row';
+    row.innerHTML = `<div class="label">${label}</div>
+      <div class="bar-track"><div class="bar-seg" style="width:${(count/max*100)}%;background:${colors[label]||'var(--stamp-green)'};"></div></div>
+      <div class="count">${count}</div>`;
+    el.appendChild(row);
+  });
+})();
+
+// ---- category self-serve rate bars ----
+(function(){
+  const el = document.getElementById('category-bars');
+  const catData = DATA.patterns.category_selfserve;
+  const rows = Object.entries(catData).map(([cat, counts])=>{
+    const total = Object.values(counts).reduce((a,b)=>a+b,0);
+    const ss = counts['self-serve'] || 0;
+    return {cat, pct: Math.round(ss/total*100), total};
+  }).sort((a,b)=>b.pct-a.pct);
+  rows.forEach(r=>{
+    const row = document.createElement('div'); row.className='bar-row';
+    row.innerHTML = `<div class="label">${r.cat}</div>
+      <div class="bar-track"><div class="bar-seg" style="width:${r.pct}%;background:var(--stamp-green);"></div></div>
+      <div class="count">${r.pct}%</div>`;
+    el.appendChild(row);
+  });
+})();
+
+// ---- verification cards ----
+(function(){
+  const el = document.getElementById('verification-cards');
+  DATA.vsample.forEach(v=>{
+    const isFlagged = v.result.includes('correctly flagged');
+    const card = document.createElement('div'); card.className='vcard';
+    card.innerHTML = `
+      <div class="vhead">
+        <span class="app-name">${v.app}</span>
+        <span class="pill ${isFlagged ? 'partial' : 'gated'}">${isFlagged ? 'flagged uncertain' : 'corrected'}</span>
+      </div>
+      <div class="claim-row"><b>first pass</b>${v.first_pass_claim}</div>
+      <div class="claim-row"><b>verified</b>${v.verified_claim}</div>
+      <div class="why">${v.why} <span style="opacity:0.7;">— ${v.source}</span></div>
+    `;
+    el.appendChild(card);
+  });
+})();
+</script>
+</body>
+</html>

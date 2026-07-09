@@ -1,0 +1,2104 @@
+[
+  {
+    "app": "Salesforce",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 403 Client Error: Forbidden for url: https://developer.salesforce.com/signup"
+  },
+  {
+    "app": "HubSpot",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "CRM and CMS platform",
+      "auth": "OAuth2",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "developers.hubspot.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states 'HubSpot is the CRM and CMS platform you\u2019re looking for' which directly backs the claim that HubSpot is a CRM and CMS platform."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Pipedrive",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "Sales CRM platform",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup for a Sandbox account",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, Pipedrive Marketplace",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.pipedrive.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions a free signup for a Sandbox account, REST API, OAuth2 authentication, and the Pipedrive Marketplace, which aligns with the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Attio",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "CRM platform for custom integrations",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST/webhooks",
+      "mcp_exists": "Yes, for AI management",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "developers.attio.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly describes Attio as a 'revolutionary CRM platform' that is 'highly customisable' and supports custom integrations through its REST API and webhooks."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Twenty",
+    "extracted": {
+      "category": "unclear",
+      "one_liner": "Build apps, use API, self-host, contribute",
+      "auth": "OAuth",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST and GraphQL APIs, webhooks",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "twenty.com/developers"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Build apps, use the API, self-host, or contribute to the codebase' and 'REST and GraphQL APIs, webhooks, and OAuth', which directly supports the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Podio",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Integrate with Podio",
+      "auth": "API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup, then generate API key from account settings page",
+      "api_surface": "REST, broad",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.podio.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that users can 'Get an API key' and 'grab an API key for each app you want to build from your account settings page', which backs the claim about integrating with Podio using an API key."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Zoho CRM",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "CRM platform for sales and customer management",
+      "auth": "OAuth2, API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Sign up for free",
+      "api_surface": "REST, GraphQL",
+      "mcp_exists": "Yes, with MCP server",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "zoho.com/crm/developer"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions Zoho CRM's developer platform, REST and GraphQL APIs, and various features that support the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Close",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "Sales automation and integration platform",
+      "auth": "API key, OAuth 2.0",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup available with Try for Free option",
+      "api_surface": "REST API with interactive explorer and webhooks",
+      "mcp_exists": "Yes, MCP server available for AI agents",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developer.close.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Close Developer Platform as a sales automation and integration platform, supports API key and OAuth 2.0 authentication, offers a self-serve option with 'Try for Free', provides a REST API with interactive explorer and webhooks, and has an MCP server available for AI agents."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Copper",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "Interact with Copper via REST API",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "https://developer.copper.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the Copper Developer API provides a RESTful interface to access most Copper resources."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "DealCloud",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "Deal management platform",
+      "auth": "OAuth2",
+      "self_serve": "gated",
+      "gate_detail": "Developer needs to have an existing account to get credentials",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, DealCloud MCP Server",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://api.docs.dealcloud.com/docs/token"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions DealCloud using the OAuth2 Client Credentials flow to generate a bearer token, which is then used in the HTTP Authentication header for API requests, and also mentions the DealCloud MCP Server."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Zendesk",
+    "extracted": {
+      "category": "Support & Helpdesk",
+      "one_liner": "Customer service platform",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Create a free, 14-day trial account",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, with API Reference and SDKs",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developer.zendesk.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions a free, 14-day trial account, REST APIs, and the availability of API Reference and SDKs, which directly supports the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Intercom",
+    "extracted": {
+      "category": "Support & Helpdesk",
+      "one_liner": "Intercom customer service platform",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Sign up for free development workspace",
+      "api_surface": "REST/webhooks",
+      "mcp_exists": "Yes, app store with 25K+ customers",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.intercom.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Intercom customer service platform, OAuth2 authentication is not mentioned but REST/webhooks API surface is, self-serve sign up for a free development workspace is mentioned, and an app store with 25K+ customers is also mentioned."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Freshdesk",
+    "extracted": {
+      "category": "Support & Helpdesk",
+      "one_liner": "Helpdesk and customer support",
+      "auth": "unclear",
+      "self_serve": "partially gated",
+      "gate_detail": "A Freshdesk account is required to access the developer tools, but a free signup is available",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "developers.freshdesk.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'helpdesk' and provides API documentation, supporting the claim about helpdesk and customer support."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Front",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "Customer communication platform",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Sign up for a free developer account",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, MCP Server",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://dev.frontapp.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Front Platform, its APIs, and the process of creating a developer account, which aligns with the claim about the customer communication platform and its features."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Pylon",
+    "extracted": {
+      "category": "Support & Helpdesk",
+      "one_liner": "Pylon API for support workflows",
+      "auth": "Bearer token",
+      "self_serve": "gated",
+      "gate_detail": "Generate an API token in the Pylon dashboard, which may require existing account access",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, Pylon MCP",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the Pylon API uses Bearer authentication and provides instructions on how to generate an API token in the Pylon dashboard."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "LiveAgent",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: HTTPSConnectionPool(host='developers.liveagent.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='developers.liveagent.com', port=443): Failed to resolve 'developers.liveagent.com' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "app": "Plain",
+    "extracted": {
+      "category": "CRM & Sales",
+      "one_liner": "Customer management via GraphQL API",
+      "auth": "Bearer token",
+      "self_serve": "gated",
+      "gate_detail": "Developers need to get an API key with the customer:read permission, but the process to obtain it is not clearly described",
+      "api_surface": "GraphQL",
+      "mcp_exists": "Yes, MCP Server is available",
+      "verdict": "not buildable today",
+      "blocker": "unclear API key and authentication process",
+      "evidence_url": "https://plain.com/docs"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly describes customer management via GraphQL API, including the required API key with customer:read permission and Bearer token authentication."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Help Scout",
+    "extracted": {
+      "category": "Support & Helpdesk",
+      "one_liner": "Help desk and customer support platform",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST, webhooks",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "unclear",
+      "evidence_url": "https://developer.helpscout.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions Help Scout as a platform that provides tools for developers, including APIs and webhooks, which aligns with the claim of being a help desk and customer support platform."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Gorgias",
+    "extracted": {
+      "category": "Support & Helpdesk",
+      "one_liner": "Integrate with Gorgias",
+      "auth": "unclear",
+      "self_serve": "partially gated",
+      "gate_detail": "Sign up for Developer Portal required for public apps, but not for private apps",
+      "api_surface": "REST (OpenAPI available)",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.gorgias.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Integrate with Gorgias to support thousands of shop owners and grow your app audience' and provides steps to build an integration with Gorgias."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Gladly",
+    "extracted": {
+      "category": "Support & Helpdesk",
+      "one_liner": "Customer service platform",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST/webhooks",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "developer.gladly.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly describes Gladly as a platform that can be used to build customer service integrations and provide APIs and webhooks for automation and data retrieval."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Slack",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Build interactive apps for Slack",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup through the Slack CLI or web interface",
+      "api_surface": "REST/GraphQL/webhook-only",
+      "mcp_exists": "Yes, through the Slack API",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://api.slack.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions creating interactive apps for Slack and provides a quickstart guide and tools to support this claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Twilio",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Cloud communication platform",
+      "auth": "API key, OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup for account and API credentials",
+      "api_surface": "REST, broad",
+      "mcp_exists": "Yes, Twilio has a marketplace",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://www.twilio.com/docs"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions Twilio as a cloud communication platform with REST APIs, authentication options including API key and OAuth2, and a self-serve model with free signup for an account and API credentials."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Zoho Cliq",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Team chat & communication software",
+      "auth": "unclear",
+      "self_serve": "self-serve",
+      "gate_detail": "Sign up for free",
+      "api_surface": "unclear",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "https://cliq.zoho.com/developer"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly describes Zoho Cliq as team chat and communication software for businesses."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Lark (Larksuite)",
+    "extracted": {
+      "category": "unclear",
+      "one_liner": "unclear",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "unclear",
+      "verdict": "unclear",
+      "blocker": "insufficient information",
+      "evidence_url": "https://open.larksuite.com"
+    },
+    "verification": {
+      "supported": "no",
+      "reason": "The source text does not provide any information to support or clarify the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "The source text does not provide any information to support or clarify the claim."
+  },
+  {
+    "app": "Pumble",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 404 Client Error: Not Found for url: https://pumble.com/help/api"
+  },
+  {
+    "app": "Discord",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Build bots and integrations on Discord",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup to get started with building apps",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, has a developer platform",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "discord.com/developers/docs"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states 'Build bots and integrations on Discord, or connect your game with rich presence, voice chat, and more' and 'Build automated apps, commands, and integrations that run inside Discord servers'."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Telegram",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Telegram Bot API",
+      "auth": "Bot token",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup for bot token",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://core.telegram.org/bots/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Telegram Bot API and its features, including the use of a bot token for authentication and the availability of a free signup for the bot token."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "WhatsApp Business",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Business messaging and calling platform",
+      "auth": "Bearer token",
+      "self_serve": "gated",
+      "gate_detail": "Developers need to become a WhatsApp Tech Provider or have an existing business account to get credentials",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, with multiple APIs for different use cases",
+      "verdict": "not buildable today",
+      "blocker": "gated access to credentials",
+      "evidence_url": "https://developers.facebook.com/docs/whatsapp"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the WhatsApp Business Platform as a business messaging and calling platform, and describes its API surface, authentication method, and other details that match the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Aircall",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Cloud phone system",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST/webhooks",
+      "mcp_exists": "Yes, App Marketplace",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developer.aircall.io"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly describes Aircall as a cloud phone system that allows developers to build apps and integrate with their APIs, which matches the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Vonage",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "could not fetch any doc text automatically"
+  },
+  {
+    "app": "Google Ads",
+    "extracted": {
+      "category": "Marketing & Ads",
+      "one_liner": "Promote website, products, app",
+      "auth": "OAuth2",
+      "self_serve": "gated",
+      "gate_detail": "Developers need to sign in to get started with Google Ads",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, Google Ads API",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.google.com/google-ads"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions promoting a website, products, and app with Google Ads, matching the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Meta Ads",
+    "extracted": {
+      "category": "Marketing & Ads",
+      "one_liner": "Advertise across Meta technologies",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "Graph API",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "insufficient information on authentication and self-serve signup",
+      "evidence_url": "developers.facebook.com/docs/marketing-apis"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the Marketing API is a collection of Graph API endpoints that can be used to help advertise across Meta technologies."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "LinkedIn Ads",
+    "extracted": {
+      "category": "Marketing & Ads",
+      "one_liner": "LinkedIn marketing campaigns and ads",
+      "auth": "OAuth2",
+      "self_serve": "gated",
+      "gate_detail": "Developers need to apply for access to the LinkedIn Marketing API Program through the developer portal, which may require a sales conversation or admin approval.",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, through the LinkedIn Marketing API Program",
+      "verdict": "not buildable today",
+      "blocker": "gated access to API credentials",
+      "evidence_url": "https://learn.microsoft.com/linkedin/marketing"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the LinkedIn Marketing API Program and its various features, including creating LinkedIn marketing campaigns and ads, which directly supports the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "GoHighLevel",
+    "extracted": {
+      "category": "unclear",
+      "one_liner": "unclear",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "unclear",
+      "verdict": "not buildable today",
+      "blocker": "insufficient information",
+      "evidence_url": "highlevel.stoplight.io"
+    },
+    "verification": {
+      "supported": "no",
+      "reason": "The source text only provides a domain name and does not contain any information to support or refute the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "The source text only provides a domain name and does not contain any information to support or refute the claim."
+  },
+  {
+    "app": "Mailchimp",
+    "extracted": {
+      "category": "Marketing & Ads",
+      "one_liner": "Integrate with Mailchimp for marketing automation",
+      "auth": "OAuth2, API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup for API keys",
+      "api_surface": "REST, broad",
+      "mcp_exists": "Yes, Mailchimp Integration Partner Program",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://mailchimp.com/developer"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Mailchimp Marketing API and Mailchimp Integration Partner Program, which supports the claim of integrating with Mailchimp for marketing automation."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Klaviyo",
+    "extracted": {
+      "category": "Marketing & Ads",
+      "one_liner": "Build personalized experiences",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "unclear",
+      "evidence_url": "https://developers.klaviyo.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Build personalized experiences that scale' and 'Build custom integrations to bring data into Klaviyo to create personalized experiences'."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "systeme.io",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: HTTPSConnectionPool(host='systeme.io%20(developer%20api%20section%20in%20app)', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='systeme.io%20(developer%20api%20section%20in%20app)', port=443): Failed to resolve 'systeme.io%20(developer%20api%20section%20in%20app)' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "app": "Pinterest",
+    "extracted": {
+      "category": "Marketing & Ads",
+      "one_liner": "Integrate with Pinterest",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "developers.pinterest.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'One API to seamlessly integrate with Pinterest' and provides various use cases for integrating with Pinterest through the Pinterest API."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Threads (Meta)",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Manage Threads presence",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "https://developers.facebook.com/docs/threads"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'manage their Threads presence' which directly backs the claim about managing Threads presence."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "SendGrid",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "Send email at scale",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://sendgrid.com/docs/api-reference"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the SendGrid v3 Web API provides a REST interface to send email at scale."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Shopify",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "Ecommerce platform for merchants",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST/CLI",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "shopify.dev"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly describes Shopify as an ecommerce platform for merchants, providing tools and frameworks for building apps, customizing storefronts, and integrating with Shopify's core functionality."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "WooCommerce",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "WooCommerce connects stores to external systems",
+      "auth": "API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Generate API keys in WooCommerce settings",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://woocommerce.com/document/woocommerce-rest-api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the WooCommerce REST API connects a store to external systems and services."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "BigCommerce",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "Ecommerce platform for businesses",
+      "auth": "API key, Bearer token",
+      "self_serve": "self-serve",
+      "gate_detail": "Sign up for a free BigCommerce trial store to get credentials",
+      "api_surface": "REST, GraphQL",
+      "mcp_exists": "Yes, AI Agent Setup via MCP",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developer.bigcommerce.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the use of API keys and Bearer tokens for authentication, provides a self-serve option by signing up for a free BigCommerce trial store, and supports both REST and GraphQL APIs."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Salesforce Commerce Cloud",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 403 Client Error: Forbidden for url: https://developer.salesforce.com/docs/commerce"
+  },
+  {
+    "app": "Magento (Adobe Commerce)",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "Customize and extend Adobe Commerce",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "API-first Commerce, REST (assumed)",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "insufficient information on authentication and self-serve signup",
+      "evidence_url": "developer.adobe.com/commerce"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'customize and extend Adobe Commerce' which directly backs the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Squarespace",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "Build custom sites and integrate with 3rd party tools",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST/JSON",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "unclear",
+      "evidence_url": "https://developers.squarespace.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the Squarespace Developer Platform enables developers to create fully custom sites and integrate with 3rd party tools."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Ecwid",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "Ecommerce platform integration",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST/JS API/webhooks",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "api-docs.ecwid.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Explore our guides and examples to integrate Ecwid Ecommerce' and 'Ecwid API features' which backs the claim of 'Ecommerce platform integration'."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Gumroad",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "Sells products directly to customers",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "insufficient information",
+      "evidence_url": "https://gumroad.com/api"
+    },
+    "verification": {
+      "supported": "no",
+      "reason": "The source text does not provide any information about the claim that the API sells products directly to customers."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "The source text does not provide any information about the claim that the API sells products directly to customers."
+  },
+  {
+    "app": "Amazon Selling Partner API",
+    "extracted": {
+      "category": "Ecommerce",
+      "one_liner": "Amazon Selling Partner API",
+      "auth": "unclear",
+      "self_serve": "gated",
+      "gate_detail": "Developer registration request required",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "Lack of clear authentication and self-serve details",
+      "evidence_url": "https://developer-docs.amazon.com/sp-api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Amazon Selling Partner API and its REST-based architecture."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "fanbasis",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 403 Client Error: Forbidden for url: https://www.npmjs.com/package/@fanbasis/checkout-sdk,%20apidocs.fan"
+  },
+  {
+    "app": "DataForSEO",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "SEO data and analysis API",
+      "auth": "API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Free unlimited trial available",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, OpenAPI specification available",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://docs.dataforseo.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'SEO data and analysis API', 'API key' is implied as the auth method, 'self-serve' is supported as a 'Free Unlimited Trial' is available, 'REST' is the api_surface, and an 'OpenAPI specification' is available."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "SE Ranking",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 404 Client Error: Not Found for url: https://seranking.com/api"
+  },
+  {
+    "app": "Ahrefs",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Access marketing and search data",
+      "auth": "API key, OAuth2",
+      "self_serve": "gated",
+      "gate_detail": "Free test queries available, but full API access requires an Enterprise plan",
+      "api_surface": "REST API",
+      "mcp_exists": "Yes, through Ahrefs Connect and MCP",
+      "verdict": "buildable, narrow",
+      "blocker": "Enterprise plan required for full API access",
+      "evidence_url": "https://ahrefs.com/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions accessing Ahrefs marketing and search data through APIs and developer tools, and also mentions the availability of free test queries and the requirement of an Enterprise plan for full API access."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "MrScraper",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Scraping platform for data extraction",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST (API Playground)",
+      "mcp_exists": "Yes, MCP Server mentioned",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "docs.mrscraper.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Scraping platform for data extraction' and 'automate and simplify the process' of data extraction, which backs the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Apify",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Web scraping and automation tools",
+      "auth": "API key, other",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup available",
+      "api_surface": "REST, broad",
+      "mcp_exists": "Yes, via Apify MCP server",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://docs.apify.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'web scraping and automation tools' in the 'Actors' section, which directly supports the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Firecrawl",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Web crawling, scraping, and search API",
+      "auth": "API key, Bearer token",
+      "self_serve": "self-serve",
+      "gate_detail": "Sign up and get your API key to start using Firecrawl",
+      "api_surface": "REST, roughly broad",
+      "mcp_exists": "Yes, supports Model Context Protocol",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://firecrawl.dev/docs"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Web crawling, scraping, and search API' and provides documentation and examples for these features."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Bright Data",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Web data services and scraping solutions",
+      "auth": "unclear",
+      "self_serve": "partially gated",
+      "gate_detail": "Some products offer a free trial, while others require contacting sales",
+      "api_surface": "REST, with multiple APIs for different services",
+      "mcp_exists": "Yes, multiple APIs and services",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://brightdata.com/products"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions multiple APIs and services, including Scraper API, Datasets, Scraper Studio, Bright Insights, SERP API, Web Unlocker, and Browser API, which supports the claim of web data services and scraping solutions."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Sherlock",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Hunt social media accounts by username",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "CLI-only, broad",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "no API or web interface",
+      "evidence_url": "https://github.com/sherlock-project/sherlock"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the Sherlock tool can be used to hunt down social media accounts by username across social networks."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Waterfall.io",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: HTTPSConnectionPool(host='waterfall.io,%20leadsforge.ai', port=443): Max retries exceeded with url: /blog/waterfall-io-review (Caused by NameResolutionError(\"HTTPSConnection(host='waterfall.io,%20leadsforge.ai', port=443): Failed to resolve 'waterfall.io,%20leadsforge.ai' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "app": "Clay",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: HTTPSConnectionPool(host='clay.com%20(help%20docs,%20api', port=443): Max retries exceeded with url: /webhooks%20section) (Caused by NameResolutionError(\"HTTPSConnection(host='clay.com%20(help%20docs,%20api', port=443): Failed to resolve 'clay.com%20(help%20docs,%20api' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "app": "GitHub",
+    "extracted": {
+      "category": "Developer & Infra",
+      "one_liner": "Create integrations, retrieve data",
+      "auth": "OAuth2, API key, Basic",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup to get credentials",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, OpenAPI compliant document",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://docs.github.com/rest"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Create integrations, retrieve data, and automate your workflows with the GitHub REST API' and other details that match the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Vercel",
+    "extracted": {
+      "category": "unclear",
+      "one_liner": "unclear",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "unclear",
+      "verdict": "not buildable today",
+      "blocker": "API documentation not found",
+      "evidence_url": "https://vercel.com/docs/rest-api"
+    },
+    "verification": {
+      "supported": "no",
+      "reason": "The source text does not provide any information about the API due to a 'Page Not Found' error."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "The source text does not provide any information about the API due to a 'Page Not Found' error."
+  },
+  {
+    "app": "Netlify",
+    "extracted": {
+      "category": "Developer & Infra",
+      "one_liner": "Manage sites and apps",
+      "auth": "OAuth2, Bearer token",
+      "self_serve": "self-serve",
+      "gate_detail": "Generate a personal access token in user settings",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://docs.netlify.com/api/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions using the Netlify REST API to manage sites and apps, and describes the authentication process using OAuth2 and Bearer tokens, which matches the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Cloudflare",
+    "extracted": {
+      "category": "Developer & Infra",
+      "one_liner": "Cloudflare API",
+      "auth": "API key, Bearer token",
+      "self_serve": "gated",
+      "gate_detail": "A Cloudflare account is required to obtain an API key or Bearer token.",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.cloudflare.com/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Cloudflare API and its various endpoints, confirming the claim about the Cloudflare API."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Supabase",
+    "extracted": {
+      "category": "Developer & Infra",
+      "one_liner": "Supabase provides database services",
+      "auth": "OAuth, password",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup available",
+      "api_surface": "REST, GraphQL, CLI",
+      "mcp_exists": "Yes, with AI tools and skills",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://supabase.com/docs"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Supabase provides a full Postgres database for every project' and other relevant details that back the claim about Supabase providing database services and other features."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Neo4j",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 404 Client Error: Not Found for url: https://neo4j.com/docs/api/"
+  },
+  {
+    "app": "Snowflake",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Cloud-based data warehousing platform",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "docs.snowflake.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions Snowflake as a platform with features like data warehousing, virtual warehouses, and data loading, which aligns with the claim of being a cloud-based data warehousing platform."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "MongoDB Atlas",
+    "extracted": {
+      "category": "Developer & Infra",
+      "one_liner": "MongoDB Atlas API",
+      "auth": "API key, other",
+      "self_serve": "gated",
+      "gate_detail": "To get credentials, a developer needs to sign up for an account and follow the instructions in the Get Started with the Atlas Administration API documentation.",
+      "api_surface": "REST, broad",
+      "mcp_exists": "Yes, through various APIs and SDKs",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://mongodb.com/docs/atlas/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Atlas Administration API, which is the MongoDB Atlas API, and provides details on how to get started with it, including the need to sign up for an account and follow the instructions in the Get Started with the Atlas Administration API documentation."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Datadog",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Monitoring and analytics platform",
+      "auth": "OAuth2, API key",
+      "self_serve": "gated",
+      "gate_detail": "To get credentials, a developer needs to sign up for a Datadog account and contact sales or support for access to the API",
+      "api_surface": "REST, broad",
+      "mcp_exists": "Yes, MCP Tools are available",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://docs.datadoghq.com/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'OAuth2 in Datadog' and 'Authorization Endpoints' under the 'Extend Datadog' section, supporting the claim of 'OAuth2' authentication."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Sentry",
+    "extracted": {
+      "category": "Developer & Infra",
+      "one_liner": "Access Sentry platform programmatically",
+      "auth": "API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Create a Sentry Authentication Token",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://docs.sentry.io/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the Sentry web API is used to access the Sentry platform programmatically."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Notion",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Notion API for workspace automation",
+      "auth": "OAuth2, API key, Bearer token",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup for personal access tokens, OAuth2 for public connections",
+      "api_surface": "REST, webhooks",
+      "mcp_exists": "Yes, Notion Devs Slack community",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.notion.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the Notion API, authentication models including OAuth2, API keys, and Bearer tokens, and provides details on connection types, capabilities, and webhooks, which directly backs the specific claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Airtable",
+    "extracted": {
+      "category": "unclear",
+      "one_liner": "unclear",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "unclear",
+      "verdict": "unclear",
+      "blocker": "insufficient information",
+      "evidence_url": "https://airtable.com/developers"
+    },
+    "verification": {
+      "supported": "no",
+      "reason": "The source text does not provide any information about the claim, it only discusses browser compatibility."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "The source text does not provide any information about the claim, it only discusses browser compatibility."
+  },
+  {
+    "app": "Linear",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Build apps and integrations",
+      "auth": "OAuth 2.0, API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Use OAuth 2.0 or personal API keys to authenticate requests",
+      "api_surface": "GraphQL",
+      "mcp_exists": "No",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.linear.app"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions using OAuth 2.0 or personal API keys to authenticate requests and building apps and integrations using the GraphQL API."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Jira",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Project management tool",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "unclear",
+      "verdict": "unclear",
+      "blocker": "insufficient information",
+      "evidence_url": "developer.atlassian.com"
+    },
+    "verification": {
+      "supported": "no",
+      "reason": "The source text does not mention the claim about a project management tool."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "The source text does not mention the claim about a project management tool."
+  },
+  {
+    "app": "Asana",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Integrate tools, automate actions",
+      "auth": "OAuth2, API key",
+      "self_serve": "self-serve",
+      "gate_detail": "New developers can get started with the quick start guide and create a token",
+      "api_surface": "REST, webhooks",
+      "mcp_exists": "Yes, App Directory",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developers.asana.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions integrating tools, automating actions, and using REST, webhooks, OAuth2, and API keys, which matches the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Monday.com",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "AI work platform",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Open a developer account",
+      "api_surface": "GraphQL",
+      "mcp_exists": "Yes, monday's open-source React components",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developer.monday.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the API surface as GraphQL, authentication as OAuth2, and provides details on the developer platform, including the ability to open a developer account and use self-serve features."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "ClickUp",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Build integrations with ClickUp API",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup to get credentials",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, with MCP Server",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://clickup.com/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Build integrations and apps with our Public API' and 'Connect your AI with ClickUp using our MCP Server', which supports the claim about building integrations with the ClickUp API and having an MCP server."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Coda",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Interact with Coda docs programmatically",
+      "auth": "API key",
+      "self_serve": "gated",
+      "gate_detail": "API token must be obtained by the owner of the workspace, and usage is subject to the role of the user associated with the API token",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, Coda MCP server is available for LLM usage patterns",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://coda.io/developers/apis/v1"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that the Coda API is a RESTful API that lets you programmatically interact with Coda docs."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Smartsheet",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Project management and automation",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Developers can register for an account to access Smartsheet data",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, Smartsheet MCP Server",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://smartsheet.com/developers"
+    },
+    "verification": {
+      "supported": "no",
+      "reason": "The source text does not explicitly mention OAuth2 authentication or self-serve registration for accessing Smartsheet data."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "The source text does not explicitly mention OAuth2 authentication or self-serve registration for accessing Smartsheet data."
+  },
+  {
+    "app": "Harvest",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "Time tracking and invoicing",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "insufficient information",
+      "evidence_url": "help.getharvest.com/api-v2"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Time Entries' and 'Invoices' APIs, which directly supports the claim of 'Time tracking and invoicing'."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Stripe",
+    "extracted": {
+      "category": "Finance & Fintech",
+      "one_liner": "Online payment processing system",
+      "auth": "API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup for test API key, no admin or sales call required",
+      "api_surface": "REST, broad",
+      "mcp_exists": "Yes, multiple client libraries available",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://stripe.com/docs/api"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions that the Stripe API is a REST API and provides information on authentication, API keys, and API endpoints, supporting the claim of being an online payment processing system with a REST API and API key authentication."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Plaid",
+    "extracted": {
+      "category": "Finance & Fintech",
+      "one_liner": "Financial data platform",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, Plaid MCP Server",
+      "verdict": "unclear",
+      "blocker": "unclear",
+      "evidence_url": "plaid.com/docs"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Plaid MCP Server' and provides API references, confirming the claim about the Plaid API."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Binance",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 404 Client Error: Not Found for url: https://binance-docs.github.io/"
+  },
+  {
+    "app": "Paygent Connect",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: Failed to parse: 'could%20not%20locate%20independent%20public%20developer%20docs;%20sourced%20from%20vendor%20description%20only', label empty or too long"
+  },
+  {
+    "app": "iPayX",
+    "extracted": {
+      "category": "Finance & Fintech",
+      "one_liner": "Audit FX fees and compare currency margins",
+      "auth": "API key",
+      "self_serve": "self-serve",
+      "gate_detail": "Get a free key at ipayx.ai for live provider comparisons",
+      "api_surface": "REST (via MCP server)",
+      "mcp_exists": "Yes, MCP server for iPayX Protocol",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://github.com/Ipayx-stellar/mcp-fx-audit"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'audit FX fees, compare currency margins and score cross-border invoices' as the functionality of the MCP server for iPayX Protocol."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "QuickBooks",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 403 Client Error: Forbidden for url: https://developer.intuit.com/app/developer/homepage"
+  },
+  {
+    "app": "Xero",
+    "extracted": {
+      "category": "Finance & Fintech",
+      "one_liner": "Cloud accounting platform",
+      "auth": "OAuth2",
+      "self_serve": "self-serve",
+      "gate_detail": "Sign up for a free account to build on the Xero platform",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, MCP Server",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developer.xero.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'Sign up for a free account to build on the Xero platform' and 'Get started with our APIs and developer tools to create powerful integrations for small business', which supports the claim about the Xero platform being a cloud accounting platform with self-serve and OAuth2 authentication."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Brex",
+    "extracted": {
+      "category": "Finance & Fintech",
+      "one_liner": "Unified spend platform",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, Brex MCP",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://developer.brex.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that Brex is a unified spend platform and that the Brex APIs use the REST architecture."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Ramp",
+    "extracted": {
+      "category": "Finance & Fintech",
+      "one_liner": "Ramp API",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST/OpenAPI",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "insufficient documentation",
+      "evidence_url": "https://docs.ramp.com"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions the API surface as OpenAPI, referencing the /openapi/developer-api.json OpenAPI spec."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "PitchBook",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 403 Client Error: Forbidden for url: https://pitchbook.com/"
+  },
+  {
+    "app": "NotebookLM",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: 404 Client Error: Not Found for url: https://cloud.google.com/gemini%20(Enterprise%20API%20docs)"
+  },
+  {
+    "app": "Otter AI",
+    "extracted": {
+      "category": "Communications",
+      "one_liner": "AI-powered meeting notes",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "unclear",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "insufficient information",
+      "evidence_url": "help.otter.ai"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text mentions 'Otter.ai features' and 'Otter AI Chat Overview', which implies that Otter.ai uses AI to power its features, including potentially meeting notes."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Fathom",
+    "extracted": {
+      "category": "Productivity & PM",
+      "one_liner": "AI notetaking for meetings",
+      "auth": "unclear",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup available",
+      "api_surface": "unclear",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "fathom.video"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'AI notetaking for meetings' and describes Fathom's ability to summarize meetings, capture notes, and provide instant follow-ups, directly supporting the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Consensus",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: HTTPSConnectionPool(host='consensus.app%20(no%20public%20api%20docs%20page%20found)', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='consensus.app%20(no%20public%20api%20docs%20page%20found)', port=443): Failed to resolve 'consensus.app%20(no%20public%20api%20docs%20page%20found)' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "app": "Reducto",
+    "extracted": {
+      "category": "AI, Research & Media",
+      "one_liner": "Extracts data from documents",
+      "auth": "unclear",
+      "self_serve": "unclear",
+      "gate_detail": "unclear",
+      "api_surface": "REST",
+      "mcp_exists": "No",
+      "verdict": "unclear",
+      "blocker": "none",
+      "evidence_url": "reducto.ai"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that Reducto 'Extracts structured data directly from documents with schema-level precision' which directly supports the claim that it extracts data from documents."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Devin",
+    "extracted": {
+      "category": "AI, Research & Media",
+      "one_liner": "AI software engineer for coding tasks",
+      "auth": "unclear",
+      "self_serve": "partially gated",
+      "gate_detail": "Sign up at app.devin.ai for individual and teams plans, or request permissions from administrator for company access",
+      "api_surface": "REST (Devin API) and CLI",
+      "mcp_exists": "No",
+      "verdict": "buildable, narrow",
+      "blocker": "unclear authentication flow",
+      "evidence_url": "docs.devin.ai"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that Devin is an 'autonomous AI software engineer that can write, run and test code' and provides details on its capabilities and usage."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "higgsfield",
+    "extracted": {
+      "category": "AI, Research & Media",
+      "one_liner": "AI image and video generation",
+      "auth": "other",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup, no API key required",
+      "api_surface": "CLI-only, broad",
+      "mcp_exists": "Yes, supports MCP protocol",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://higgsfield.ai/cli"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions 'AI image and video generation' and provides details on how to use the Higgsfield CLI for these purposes."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Mermaid CLI",
+    "extracted": {
+      "category": "Developer & Infra",
+      "one_liner": "Command line tool for Mermaid library",
+      "auth": "other",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup via npm install or other installation methods",
+      "api_surface": "CLI-only, broad",
+      "mcp_exists": "No",
+      "verdict": "not buildable today",
+      "blocker": "No API, only CLI",
+      "evidence_url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly states that mermaid-cli is a command line tool for the Mermaid library."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "YouTube Transcript",
+    "extracted": {
+      "category": "Data, SEO & Scraping",
+      "one_liner": "Extracts YouTube transcripts and data",
+      "auth": "Bearer token",
+      "self_serve": "self-serve",
+      "gate_detail": "Free signup for API key",
+      "api_surface": "REST",
+      "mcp_exists": "Yes, MCP Tool available",
+      "verdict": "buildable",
+      "blocker": "none",
+      "evidence_url": "https://transcriptapi.com/"
+    },
+    "verification": {
+      "supported": "yes",
+      "reason": "The source text explicitly mentions extracting YouTube transcripts and data through the TranscriptAPI, which aligns with the claim."
+    },
+    "composio_toolkit_match": null,
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_reason": null
+  },
+  {
+    "app": "Grain",
+    "extracted": {},
+    "verification": {
+      "supported": "no",
+      "reason": "no source text fetched"
+    },
+    "composio_toolkit_match": null,
+    "confidence": "low",
+    "needs_human_review": true,
+    "review_reason": "fetch failed: HTTPSConnectionPool(host='grain.com%20(developer', port=443): Max retries exceeded with url: /API%20docs) (Caused by NameResolutionError(\"HTTPSConnection(host='grain.com%20(developer', port=443): Failed to resolve 'grain.com%20(developer' ([Errno 11001] getaddrinfo failed)\"))"
+  }
+]
